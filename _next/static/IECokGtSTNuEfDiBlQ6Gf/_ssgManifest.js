@@ -1,0 +1,1 @@
+self.__SSG_MANIFEST=new Set(["\u002F[locale]","\u002F[locale]\u002Fkontakt","\u002F[locale]\u002Ftermin-vereinbaren","\u002F[locale]\u002Fueber-uns","\u002F[locale]\u002Funser-angebot"]);self.__SSG_MANIFEST_CB&&self.__SSG_MANIFEST_CB()
